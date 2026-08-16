@@ -20,7 +20,7 @@
 
 const SHEET_ID = "1--33LaLoAx_ewJMRUwzQbRi8ihAARlGpjhmRZlr7DsM";          // from the Sheet's URL
 const SHEET_NAME = "Sheet1";                          // tab name within the sheet
-const SECRET = "awilreunvasioev789349vnoijk6n98";   // must match config.js
+const SECRET = "009cc901be411d457df4df5292de67585b7c615b402260916b3857b0cc8644b9";   // must match config.js
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
